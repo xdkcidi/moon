@@ -1,0 +1,889 @@
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --bg-color: #ffffff;
+  --light-text: #fffdfb;
+  --dark-text: #595667;
+  --dark-heading: #3a3845;
+}
+
+body {
+  font-family: "Inter";
+  background-color: var(--bg-color);
+  color: var(--dark-text);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.me-auto {
+  margin-right: 0px !important;
+}
+
+.navbar-collapse {
+  justify-content: space-around;
+}
+
+.bg-body-tertiary {
+  background-color: transparent !important;
+}
+
+main {
+  flex: 1;
+}
+
+header {
+  background-color: #ffffff;
+  padding: 28px 165px;
+  border-bottom: 1px solid #cac9cf;
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav .burger-icon {
+  display: none;
+  width: 20px;
+  height: 20px;
+}
+header nav .logo a img {
+  width: 145px;
+}
+header nav .menu ul {
+  margin-bottom: 0px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+header nav .menu ul li a {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  color: #3a3845;
+}
+header nav .icons {
+  display: flex;
+  gap: 24px;
+}
+header nav .icons a img {
+  width: 20px;
+  height: 20px;
+}
+
+.burger-menu {
+  display: none;
+}
+.burger-menu .burger-content .burger-left .burger-list ul li {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  color: #3a3845;
+}
+.burger-menu .burger-content .burger-left .burger-icons a img {
+  width: 20px;
+  height: 20px;
+}
+.burger-menu .burger-content img {
+  width: 20px;
+  height: 20px;
+}
+
+.hero-section {
+  height: 640px;
+  background-image: url(./../img/bg-hero.png);
+  background-size: cover; /* Изменил на cover для лучшего отображения фона */
+  padding: 0;
+  position: relative; /* Добавляем для позиционирования */
+  display: flex; /* Добавляем flex */
+  align-items: center; /* Выравниваем по вертикали */
+}
+
+.hero-section .container {
+  background-color: #826f66;
+  width: 420px;
+  height: 640px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-left: 170px; /* Добавляем отступ слева */
+  position: relative; /* Для корректного позиционирования */
+}
+
+.hero-logo {
+  width: 63px;
+  height: 61px;
+  margin-bottom: 12px;
+}
+
+.handicrafted-text {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  color: var(--light-text);
+}
+
+.bat-trang-text {
+  font-family: "EB Garamond";
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--light-text);
+}
+
+.shop-btn {
+  padding: 10px 50px;
+  font-weight: bold;
+  background-color: var(--bg-color);
+  color: #826f66;
+  border-radius: 0;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.categories-section {
+  padding: 50px 0;
+  text-align: center;
+  max-width: 1110px;
+  margin: 0 auto;
+}
+
+.category-item {
+  margin-bottom: 30px;
+}
+
+.category-item img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.category-item h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--dark-heading);
+}
+
+.promo-section {
+  padding: 0;
+  margin: 0 auto;
+  max-width: 1110px;
+  max-height: 348px;
+}
+
+.promo-section .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f7f6f5;
+  text-align: center;
+}
+
+.promo-heading {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: var(--heading-color);
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.lorem-text {
+  font-size: 16px;
+  color: var(--dark-text);
+}
+
+.promo-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--heading-color);
+  font-weight: bold;
+  text-decoration: none;
+  padding-bottom: 5px;
+}
+
+.promo-img {
+  height: 348px;
+  width: 555px;
+  margin: 0;
+}
+
+.best-sellers-section {
+  background-color: var(--bg-color);
+  padding: 80px 0;
+  margin: 0 auto;
+  width: 1110px;
+}
+
+.best-sellers-section h2 {
+  font-family: "EB Garamond", serif;
+  font-size: 36px;
+  color: var(--dark-heading);
+  margin-bottom: 30px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 15px 0;
+}
+
+.product-description {
+  font-size: 14px;
+  color: #807f86;
+  margin-bottom: 15px;
+  min-height: 60px;
+  flex-grow: 1;
+}
+
+.product-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dark-heading);
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 14px;
+  color: var(--dark-heading);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.product-card .btn {
+  background-color: var(--bg-color);
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 0;
+  border: 1px solid #3a3845;
+  color: var(--dark-heading);
+}
+
+.made-in .content {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  max-width: 1110px;
+}
+
+.made-in-row {
+  display: flex;
+  width: 100%;
+}
+
+.made-in-text-block,
+.made-in-block {
+  width: 555px;
+  height: 348px;
+  background-color: #f7f6f5;
+  padding: 0; /* Убедимся, что нет внутренних отступов */
+  margin: 0; /* Убедимся, что нет внешних отступов */
+}
+
+.made-in-content {
+  color: #3a3845;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  width: 100%; /* Занимает всю ширину родителя */
+  height: 100%;
+  padding: 0; /* Убираем внутренние отступы */
+  margin: 0; /* Убираем внешние отступы */
+  box-sizing: border-box; /* Учитываем padding в общей ширине */
+}
+
+.made-in-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%; /* Занимает всю ширину родителя */
+  padding: 0 20px; /* Добавляем небольшой отступ по бокам для текста */
+  box-sizing: border-box;
+}
+
+.made-in-1 {
+  width: 100%;
+  max-width: 398px; /* Ограничиваем максимальную ширину */
+  text-align: center;
+  font-family: "Garamond";
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 32px;
+  margin: 0; /* Убираем отступы */
+}
+
+.made-in-2 {
+  width: 100%;
+  max-width: 435px; /* Ограничиваем максимальную ширину */
+  text-align: center;
+  color: #595667;
+  font-family: "Inter";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin: 0; /* Убираем отступы */
+}
+
+.made-in-3 {
+  width: 124px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter";
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  text-decoration: underline;
+  margin: 0; /* Убираем отступы */
+}
+
+.made-in-photo {
+  width: 555px;
+  height: 348px;
+}
+
+.made-in-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.new-arrivals-section {
+  background-color: var(--bg-color);
+  padding: 80px 0;
+  margin: 0 auto;
+  max-width: 1110px;
+}
+
+.section-title {
+  font-family: "EB Garamond", serif;
+  font-size: 30px;
+  color: var(--dark-heading);
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.blog-section {
+  background-color: var(--bg-color);
+  padding: 80px 0;
+}
+
+.blog-section .container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.blog-card {
+  background-color: #f7f6f5;
+  display: flex;
+  width: 100%;
+  max-width: 1110px; /* Добавлено ограничение максимальной ширины */
+  margin: 0 auto; /* Центрирование */
+}
+
+.blog-text {
+  height: 385px;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.blog-category {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: var(--dark-text);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.blog-title {
+  font-family: "EB Garamond", serif;
+  font-size: 28px;
+  color: var(--dark-heading);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.blog-excerpt {
+  font-size: 16px;
+  color: var(--dark-text);
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.read-more-link {
+  display: inline-block;
+  color: var(--dark-heading);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid var(--dark-heading);
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+.read-more-link:hover {
+  color: var(--dark-text);
+  border-bottom-color: var(--dark-text);
+}
+
+.blog-img {
+  width: 50%;
+  height: 385px;
+  object-fit: cover;
+}
+
+.email-section {
+  padding: 80px 0;
+  background-color: var(--bg-color);
+}
+
+.email-title {
+  font-size: 16px;
+  color: var(--dark-text);
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.email-subtitle {
+  font-family: "EB Garamond", serif;
+  font-size: 28px;
+  color: var(--dark-heading);
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.email-form .form-control {
+  height: 50px;
+  border-radius: 0;
+  border: none;
+  border-bottom: 1px solid #000; /* Подчеркивание только снизу */
+  background-color: transparent;
+  text-align: center;
+}
+
+.underlined-input {
+  border-radius: 0;
+  border: none;
+  border-bottom: 1px solid #000;
+  box-shadow: none;
+}
+
+.email-form .btn {
+  border-radius: 0;
+  margin-top: 15px; /* Отступ между полем ввода и кнопкой */
+  background-color: var(--bg-color);
+  border: 1px solid var(--dark-heading);
+  color: var(--dark-text);
+  font-size: 12px;
+  border-radius: 0;
+  padding: 15px 25px;
+  font-weight: 600;
+}
+
+footer {
+  background-color: var(--dark-heading);
+  padding: 50px 165px;
+}
+
+footer .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-up {
+  display: flex;
+  justify-content: space-between;
+  width: 1110px;
+  height: 318px;
+  border-bottom: 1px solid var(--light-text);
+}
+
+.footer-left {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 40%;
+}
+
+.footer-left-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.footer-left-content img {
+  width: 145px;
+}
+
+.footer-text {
+  width: 300px;
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  color: rgba(229, 229, 229, 1);
+}
+
+.footer-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 142px;
+  height: 41px;
+  border: solid var(--light-text) 1px;
+}
+
+.footer-btn-content {
+  display: flex;
+  align-items: center;
+}
+
+.btn-text {
+  text-decoration: none;
+  font-family: "Inter";
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 2px;
+  color: var(--light-text);
+}
+
+.footer-btn-content img {
+  width: 11px;
+  height: 11px;
+}
+
+.footer-right {
+  display: flex;
+  justify-content: center;
+  gap: 72px;
+  width: 60%;
+  border-left: 1px solid var(--light-text);
+}
+
+.right-block {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right-title {
+  color: var(--bg-color);
+  font-family: "Inter";
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 18px;
+}
+
+.right-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.right-list a {
+  text-decoration: none;
+  color: rgba(229, 229, 229, 1);
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.footer-down {
+  display: flex;
+  gap: 5px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Inter";
+  line-height: 22px;
+}
+
+.copyright-1 {
+  color: #a6a6a8;
+}
+
+.copyright-2 {
+  color: #cac9cf;
+}
+
+.copyright-3 {
+  color: #807f86;
+  text-decoration: underline;
+}
+
+@media (max-width: 430px) {
+    header {
+    padding: 20px;
+  }
+
+  header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header nav .burger-icon {
+    display: flex;
+  }
+
+ .logo a img {
+    width: 125px;
+  }
+
+  header nav .menu {
+    display: none;
+  }
+
+  header nav .icons {
+    display: flex;
+  }
+
+ .icons a img {
+    display: none;
+  }
+
+  header nav .icons a .cart {
+    display: flex;
+  }
+
+  .burger-menu {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(58, 56, 69, 0.7);
+  }
+
+  .burger-menu .burger-content {
+    background-color: #ffffff;
+    width: 430px;
+    height: 150px;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+ .burger-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+ .burger-list ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style-type: none;
+  }
+
+ .burger-list ul li a {
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22px;
+    color: var(--dark-heading);
+    text-decoration: none;
+  }
+
+ .burger-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+
+ .burger-icons a img {
+    width: 20px;
+    height: 20px;
+  }
+
+ .burger-content img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero-section {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .hero-section .container {
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+    margin: 0;
+  }
+
+  .categories-section {
+    padding: 30px 15px;
+  }
+
+  .promo-section .container {
+    flex-direction: column;
+  }
+
+  .promo-img {
+    width: 100%;
+    height: auto;
+    order: -1;
+  }
+
+  /* Категории — горизонтальный скролл (в одну строку) */
+  .categories-section {
+    padding: 20px 15px;
+    overflow-x: auto; /* Включаем горизонтальный скролл */
+    white-space: nowrap; /* Запрещаем перенос на новую строку */
+    -webkit-overflow-scrolling: touch; /* Плавный скролл на iOS */
+    display: flex; /* Делаем flex-контейнер */
+    gap: 12px; /* Отступ между элементами */
+    scrollbar-width: none; /* Скрываем скроллбар в Firefox */
+  }
+
+  .categories-section::-webkit-scrollbar {
+    display: none; /* Скрываем скроллбар в Chrome/Safari */
+  }
+
+  .category-item {
+    display: inline-block; /* Или можно оставить flex */
+    flex: 0 0 auto; /* Не сжимать и не растягивать */
+    width: 140px; /* Фиксированная ширина карточки */
+    text-align: center;
+  }
+
+  .category-item img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 8px;
+  }
+
+  .category-item h3 {
+    font-size: 14px;
+    white-space: normal; /* Разрешаем перенос текста внутри */
+  }
+
+  .best-sellers-section {
+    width: 100%;
+    padding: 30px 15px;
+  }
+
+  .best-sellers-section .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -8px;
+  }
+
+  .best-sellers-section .col-md-3 {
+    width: 50%;
+    padding: 0 8px;
+    margin-bottom: 20px;
+  }
+
+  .made-in-row {
+    flex-direction: column;
+  }
+
+  .made-in-text-block,
+  .made-in-block {
+    width: 100%;
+    height: auto;
+  }
+
+  .made-in-photo {
+    width: 100%;
+    height: 250px;
+  }
+
+  .blog-card {
+    flex-direction: column;
+  }
+
+  .blog-text,
+  .blog-img {
+    width: 100%;
+    height: auto;
+  }
+
+  footer {
+    padding: 40px 20px;
+  }
+
+  footer .content {
+    flex-direction: column;
+    gap: 0px;
+  }
+
+ .footer-up {
+    width: 390px;
+    height: auto;
+    flex-direction: column;
+    border: none;
+  }
+
+ .footer-left {
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 303px;
+    padding-bottom: 30px;
+    width: 390px;
+    border-bottom: 1px solid #cac9cf;
+  }
+
+ .footer-right {
+    padding: 30px 0px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 48px;
+    width: 390px;
+    border: none;
+  }
+  
+ .right-block {
+    width: 171px;
+    gap: 30px;
+  }
+  
+ .right-list {
+    gap: 24px;
+  }
+
+ .footer-down {
+    padding-top: 30px;
+    border-top: 1px solid #cac9cf;
+    width: 390px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+ .copyright-2 {
+    display: none;
+  }
+
+ .last {
+    display: flex;
+  }
+
+ .term-priv {
+    gap: 0px;
+  }
+}

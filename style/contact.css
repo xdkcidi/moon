@@ -1,0 +1,396 @@
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --bg-color: #ffffff;
+  --light-text: #fffdfb;
+  --dark-text: #595667;
+  --dark-heading: #3a3845;
+}
+
+body {
+  font-family: "Inter";
+  background-color: var(--bg-color);
+  color: var(--dark-text);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.me-auto {
+  margin-right: 0px !important;
+}
+
+.navbar-collapse {
+  justify-content: space-around;
+}
+
+.bg-body-tertiary {
+  background-color: transparent !important;
+}
+
+main {
+  flex: 1;
+}
+
+header {
+  background-color: var(--bg-color);
+  border-bottom: #000000 solid 1px;
+  padding: 0px 165px 0px 165px;
+  height: 82px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container-fluid {
+  gap: 200px;
+}
+
+.navbar-brand img {
+  width: 145px;
+}
+
+.collapse {
+  gap: 200px;
+}
+
+.collapse ul {
+  gap: 60px;
+}
+
+.collapse ul li a {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  font-family: "Inter";
+  color: var(--dark-heading);
+}
+
+.icons {
+  display: flex;
+  gap: 24px;
+}
+
+.icons a img {
+  width: 20px;
+  height: 20px;
+}
+
+.hero-section {
+  height: 640px;
+  background-image: url("./../img/contact-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero-section .container {
+  background-color: #3a3845;
+  width: 420px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-left: 170px;
+}
+
+.hero-logo {
+  width: 63px;
+  height: 61px;
+  margin-bottom: 12px;
+}
+
+.contact-line {
+  border: 1px solid #cac9cf;
+  width: 238px;
+  margin: 0 auto 20px;
+  opacity: 1; /* чтобы линия была полностью видимой */
+}
+
+.handicrafted-text {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  color: var(--light-text);
+}
+
+.bat-trang-text {
+  font-family: "EB Garamond", serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--light-text);
+}
+
+.social-list {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.social-link {
+  background-color: #c69b7b;
+  width: 24px;
+  height: 24px;
+  padding: 0 4px;
+}
+
+.contact-section {
+  padding: 80px 0;
+  background-color: var(--bg-color);
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-family: "EB Garamond", serif;
+  font-size: 36px;
+  color: var(--dark-heading);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.contact-description {
+  font-size: 16px;
+  color: var(--dark-text);
+  line-height: 1.5;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.contact-info {
+  padding: 10px;
+  margin-bottom: 0;
+}
+
+.info-heading {
+  font-size: 14px;
+  color: var(--dark-heading);
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.info-text {
+  font-size: 14px;
+  color: #c69b7b;
+  line-height: 1.5;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.contact-form {
+  width: 822px;
+}
+
+.form-control {
+  border-radius: 0;
+  border: 1px solid var(--dark-heading);
+  color: #807f86;
+  padding: 10px 15px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--dark-heading);
+  text-align: left;
+}
+
+.form-btn {
+  border-radius: 0;
+  background-color: var(--dark-heading);
+  color: var(--bg-color);
+  font-size: 12px;
+  padding: 12px 24px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.map-section {
+  padding: 0;
+  margin: 0;
+}
+
+.map-container {
+  width: 100%;
+  height: 496px;
+}
+
+footer {
+  background-color: var(--dark-heading);
+  padding: 50px 165px;
+}
+
+footer .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-up {
+  display: flex;
+  justify-content: space-between;
+  width: 1110px;
+  height: 318px;
+  border-bottom: 1px solid var(--light-text);
+}
+
+.footer-left {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 40%;
+}
+
+.footer-left-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.footer-left-content img {
+  width: 145px;
+}
+
+.footer-text {
+  width: 300px;
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  color: rgba(229, 229, 229, 1);
+}
+
+.footer-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 142px;
+  height: 41px;
+  border: solid var(--light-text) 1px;
+}
+
+.footer-btn-content {
+  display: flex;
+  align-items: center;
+}
+
+.btn-text {
+  text-decoration: none;
+  font-family: "Inter";
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 2px;
+  color: var(--light-text);
+}
+
+.footer-btn-content img {
+  width: 11px;
+  height: 11px;
+}
+
+.footer-right {
+  display: flex;
+  justify-content: center;
+  gap: 72px;
+  width: 60%;
+  border-left: 1px solid var(--light-text);
+}
+
+.right-block {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right-title {
+  color: var(--bg-color);
+  font-family: "Inter";
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 18px;
+}
+
+.right-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.right-list a {
+  text-decoration: none;
+  color: rgba(229, 229, 229, 1);
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.footer-down {
+  display: flex;
+  gap: 5px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Inter";
+  line-height: 22px;
+}
+
+.copyright-1 {
+  color: #a6a6a8;
+}
+
+.copyright-2 {
+  color: #cac9cf;
+}
+
+.copyright-3 {
+  color: #807f86;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 50px 0;
+  }
+
+  .contact-description {
+    font-size: 16px;
+  }
+
+  .contact-info,
+  .contact-form {
+    margin-bottom: 30px;
+  }
+
+  .map-container iframe {
+    height: 350px;
+  }
+}
